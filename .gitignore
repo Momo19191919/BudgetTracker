@@ -1,0 +1,4 @@
+node_modules/
+budget.db
+.env
+.DS_Store
