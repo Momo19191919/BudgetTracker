@@ -4,9 +4,53 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Budget Tracker</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Budget Tracker</h1>
-  <p>Server is running. The user interface follows in Sprint 2.</p>
+  <header class="header">
+    <h1>Budget Tracker</h1>
+    <p class="subtitle">Keep track of your income and expenses</p>
+  </header>
+
+  <main class="container">
+
+    <div class="grid">
+      <form to add a transaction>
+      <section class="card">
+        <h2 id="form-title">Add transaction</h2>
+        <form id="transaction-form">
+          <div class="type-switch">
+            <label><input type="radio" name="type" value="expense" checked> Expense</label>
+            <label><input type="radio" name="type" value="income"> Income</label>
+          </div>
+          <label>Amount (€)
+            <input type="number" id="amount" min="0.01" step="0.01" required>
+          </label>
+          <label>Category
+            <select id="category" required></select>
+          </label>
+          <label>Date
+            <input type="date" id="date" required>
+          </label>
+          <label>Description
+            <input type="text" id="description" maxlength="100" placeholder="e.g. Groceries">
+          </label>
+          <p id="form-error" class="error"></p>
+          <div class="form-buttons">
+            <button type="submit" class="btn" id="submit-btn">Add</button>
+          </div>
+        </form>
+      </section>
+
+      <!list of transactions>
+      <section class="card">
+        <h2>Transactions</h2>
+        <ul id="transaction-list" class="transaction-list"></ul>
+        <p id="empty-text" class="muted hidden">No transactions found.</p>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
 </body>
 </html>
