@@ -110,6 +110,17 @@ input:focus, select:focus { outline: 2px solid var(--primary); border-color: tra
 .t-amount { font-weight: 700; white-space: nowrap; }
 .income { color: var(--income); }
 .expense { color: var(--expense); }
+.t-actions { display: flex; gap: 4px; }
+.icon-btn {
+  border: 1px solid var(--border);
+  background: #fff;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.icon-btn:hover { background: var(--bg); }
+.icon-btn.delete { color: var(--expense); }
 
 /*phones*/
 @media (max-width: 760px) {
